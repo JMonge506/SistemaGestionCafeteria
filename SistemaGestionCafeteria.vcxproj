@@ -139,7 +139,24 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="ArbolProductos.cpp" />
+    <ClCompile Include="ArregloProductos.cpp" />
+    <ClCompile Include="ColaPedidos.cpp" />
+    <ClCompile Include="ListaPedidos.cpp" />
+    <ClCompile Include="PilaHistorial.cpp" />
     <ClCompile Include="SistemaGestionCafeteria.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ArbolProductos.h" />
+    <ClInclude Include="ArregloProductos.h" />
+    <ClInclude Include="ColaPedidos.h" />
+    <ClInclude Include="ListaPedidos.h" />
+    <ClInclude Include="Pedido.h" />
+    <ClInclude Include="PilaHistorial.h" />
+    <ClInclude Include="Producto.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
